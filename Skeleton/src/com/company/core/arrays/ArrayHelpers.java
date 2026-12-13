@@ -53,9 +53,25 @@ public class ArrayHelpers {
 
     }
 
+    /**
+    * Copies elements from sourceArray, starting from sourceStartIndex into destinationArray,
+    * starting from destStartIndex, taking count elements.
+    *
+    * @param sourceArray int[] - The array to copy from
+    * @param sourceStartIndex int[] - The starting index in sourceArray
+    * @param destinationArray int[] - The array to copy to
+    * @param destStartIndex int[] - The starting index in destinationArray
+    * @param count int - The number of elements to copy
+    * @return void
+    *
+    * @author Telma Ivanova
+    */
     public static void copyFrom(int[] sourceArray, int sourceStartIndex,
                                 int[] destinationArray, int destStartIndex, int count) {
-
+        for (int i = sourceStartIndex; i < count; i++) {
+            destinationArray[destStartIndex] = sourceArray[i];
+            destStartIndex++;
+        }
     }
 
     public static void fill(int[] source, int element) {
