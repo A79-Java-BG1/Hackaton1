@@ -23,8 +23,23 @@ public class StringHelpers {
         return false;
     }
 
+    /**
+     * Finds the first index of <code>target</code> in <code>source</code>.
+     *
+     * @param source The string to search in
+     * @param target The character to search for
+     * @return The index of the first occurrence of target, or -1 if it is not found.
+     *
+     * @author Edzhe Kartal
+     */
     public static int firstIndexOf(String source, char target) {
-        return 0;
+        char[] chars = source.toCharArray();
+        for (int i = 0; i < chars.length; i++) {
+            if (chars[i] == target) {
+                return i;
+            }
+        }
+        return -1;
     }
 
     public static int lastIndexOf(String source, char symbol) {
@@ -49,8 +64,21 @@ public class StringHelpers {
         return null;
     }
 
+    /**
+     * Reverses <code>source</code>.
+     *
+     * @param source The string to reverse
+     * @return A new string with the characters of source in reverse order.
+     *
+     * @author Edzhe Kartal
+     */
     public static String reverse(String source) {
-        return null;
+        char[] chars = source.toCharArray();
+        String result = "";
+        for (int i = chars.length - 1; i >= 0; i--) {
+            result += chars[i];
+        }
+        return result;
     }
 
     public static String section(String source, int start, int end) {
