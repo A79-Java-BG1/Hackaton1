@@ -103,8 +103,37 @@ public class ArrayHelpers {
         return 0;
     }
 
+    /**
+     * Removes all occurrences of element within source
+     *
+     * @param source int[] - The array to remove from
+     * @param element int - The element to check for
+     * @return int[] - A new array with all occurrences of element removed
+     *
+     * @author Telma Ivanova
+     */
     public static int[] removeAllOccurrences(int[] source, int element) {
-        return new int[1];
+        //count the occurrences of the element
+        int occurences = 0;
+        for (int i = 0; i < source.length; i++) {
+            if (source[i] == element) {
+                occurences++;
+            }
+        }
+
+        //creates new array with length that is the length of the source array minus the occurences
+        int[] arrayWithNoOccurrences = new int[source.length - occurences];
+
+        //keeps the index for the new array in case an occurrence is met
+        int index = 0;
+        for (int i = 0; i < source.length; i++) {
+            if (source[i] != element) { //fills in the new array only with an elements that are different from the element in the parameters
+                arrayWithNoOccurrences[index] = source[i];
+                index++;
+            }
+        }
+
+        return arrayWithNoOccurrences;
     }
 
     public static void reverse(int[] arrayToReverse) {
