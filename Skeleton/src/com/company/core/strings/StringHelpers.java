@@ -70,7 +70,7 @@ public class StringHelpers {
         if (sourceAsCharArray[sourceAsCharArray.length-1]==target){
             return true;
         }
-        return false;
+        return false; 
     }
 
     public static int firstIndexOf(String source, char target) {
