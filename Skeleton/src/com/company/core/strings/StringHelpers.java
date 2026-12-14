@@ -7,8 +7,22 @@ public class StringHelpers {
         return null;
     }
 
+    /**
+     * Capitalizes a string changing the first character to title case. No other characters are changed. If source is empty returns empty string.
+     *
+     * @param source String - The string to modify
+     * @return String - The capitalized string or empty string if source is empty
+     *
+     * @author Telma Ivanova
+     */
     public static String capitalize(String source) {
-        return null;
+        char[] word = source.toCharArray();
+        if (word.length == 0) {
+            return source;
+        }
+
+        word[0] -= 32;
+        return new String(word);
     }
 
     public static String concat(String string1, String string2) {
